@@ -97,7 +97,7 @@ This `ViewModel` shows how to load the sensitive data on, for instance, an `Auth
         void LoadSettings()
         {
             IsLoading = true;
-            PassPhrase = SettingsApp.Firebase_PassPhrase;
+            PassPhrase = SettingsApp.PassPhrase;
             IsLoading = false;
         }
         #endregion
@@ -116,8 +116,8 @@ This `ViewModel` shows how to load the sensitive data on, for instance, an `Auth
                     LoadSettings();
                     IsLoading = true;
 
-                    EmailAddress = SettingsApp.Firebase_Username;
-                    Password = SettingsApp.Firebase_Password;
+                    EmailAddress = SettingsApp.Username;
+                    Password = SettingsApp.Password;
 
                     IsLoading = false;
                 });
